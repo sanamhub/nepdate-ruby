@@ -16,7 +16,7 @@ gem "rake", "13.4.2"
 gem "rbs", "4.2.0"
 # rubocop-ast 1.46 asks Prism for the versioned adapter that Ruby 4.0 no longer
 # ships. 1.50.0 supports Ruby 4.0 and still satisfies RuboCop's >= 1.44, < 2.0 range.
-gem "rubocop-ast", "1.51.0"
+gem "rubocop-ast", "1.52.0"
 gem "simplecov", "1.3.2"
 # standard 1.50 pins RuboCop 1.75, so the lint rules are unchanged even though
 # rubocop-ast is newer.

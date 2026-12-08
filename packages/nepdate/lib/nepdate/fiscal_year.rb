@@ -3,7 +3,7 @@
 module NepDate
   # A fiscal year, 1 Shrawan through the end of Ashad of the following BS year. The value
   # carries the BS year in which it starts, so a date in months 1 to 3 belongs to the fiscal
-  # year that started in the previous BS year (D-08).
+  # year that started in the previous BS year.
   class FiscalYear
     include Comparable
 

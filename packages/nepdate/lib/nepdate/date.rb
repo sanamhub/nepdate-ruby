@@ -160,7 +160,7 @@ module NepDate
       alias_method :from_ymd_int, :from_ymd
 
       # Reads the JSON string written by +to_json+: a quoted "YYYY-MM-DD" value. A JSON null or
-      # object is rejected, because this port has no zero date (D-01, D-11).
+      # object is rejected, because this port has no zero date.
       def from_json(text)
         value = JSON.parse(text)
         unless value.is_a?(String)
@@ -173,7 +173,7 @@ module NepDate
       end
 
       # Ordered batch conversion from AD dates. Accepts +::Date+, +DateTime+ and +Time+ values
-      # and keeps input order (D-11).
+      # and keeps input order.
       def from_gregorian_batch(dates)
         dates.map do |value|
           case value
@@ -186,12 +186,12 @@ module NepDate
         end
       end
 
-      # Ordered batch conversion from BS text to AD +::Date+ values (D-11).
+      # Ordered batch conversion from BS text to AD +::Date+ values.
       def parse_batch(texts)
         texts.map { |text| parse(text).to_date }
       end
 
-      # Ordered batch conversion from BS dates to AD +::Date+ values (D-11).
+      # Ordered batch conversion from BS dates to AD +::Date+ values.
       def to_gregorian_batch(dates)
         dates.map(&:to_date)
       end
@@ -277,7 +277,7 @@ module NepDate
       serial - CalendarTable::YEAR_START.fetch(year - CalendarTable::MIN_YEAR) + 1
     end
 
-    # The BS year length, 364 to 367 days (D-12), not Gregorian leap-ness.
+    # The BS year length, 364 to 367 days, not Gregorian leap-ness.
     def year_length
       index = year - CalendarTable::MIN_YEAR
       CalendarTable::YEAR_START.fetch(index + 1) - CalendarTable::YEAR_START.fetch(index)
@@ -407,7 +407,7 @@ module NepDate
       add_months(years * 12, overflow: overflow)
     end
 
-    # +other - self+, the direction of ALGORITHM.md +days_between(a, b)+ (D-07).
+    # +other - self+, the direction of ALGORITHM.md +days_between(a, b)+.
     def days_until(other)
       expect_date!(other)
       other.serial - serial
@@ -453,7 +453,7 @@ module NepDate
       raise TypeError, "can only add an Integer to a NepDate::Date"
     end
 
-    # +self - other+ keeps the C# direction and is positive when self is later (D-07). Subtracting
+    # +self - other+ keeps the C# direction and is positive when self is later. Subtracting
     # an integer is the Ruby convenience for moving backwards.
     def -(other)
       return add_days(-other) if other.is_a?(Integer)

@@ -80,7 +80,7 @@ end
 module NepDate
   class Date
     # One lookup returning the tithi, holiday flag and events of this date. It comes from the
-    # patro gem, so the core has no reference to it (D-13).
+    # patro gem, so the core has no reference to it.
     def calendar_info
       Patro.info(self)
     end

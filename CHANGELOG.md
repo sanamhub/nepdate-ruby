@@ -3,8 +3,7 @@
 All notable changes are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project follows
 [Semantic Versioning](https://semver.org/). Every NepDate SDK shares one `MAJOR.MINOR` line, so this
-repository joins at `1.0.0-rc.1` with the other ports
-([hub ADR-0007](https://github.com/sanamhub/nepdate/blob/main/docs/adr/0007-one-version-line-for-every-sdk.md)).
+repository joins at `1.0.0-rc.1` with the other ports.
 
 ## [Unreleased]
 
@@ -14,7 +13,7 @@ No changes since 1.0.0-rc.1.
 
 ## [1.0.0-rc.1] - 2026-11-04
 
-The API is stable from 1.0 (hub ADR-0009). This is the first release of the Ruby port.
+The API is stable from 1.0. This is the first release of the Ruby port.
 
 ### Added
 
@@ -37,8 +36,8 @@ The API is stable from 1.0 (hub ADR-0009). This is the first release of the Ruby
   README and API reference whose Ruby samples run and are checked in CI.
 - A benchmark of B1 to B8 against the C# baseline, with the RubyGems evidence in
   `docs/competitors.md`.
-- CI on Linux, macOS and Windows over Ruby 3.4, the current stable release and `head`, the hub's
-  shared-check, CodeQL for Ruby and Actions, Scorecard, dependency review, and the release and
+- CI on Linux, macOS and Windows over Ruby 3.4, the current stable release and `head`, a check
+  that the shared data is current, CodeQL for Ruby and Actions, Scorecard, dependency review, and the release and
   verify-published workflows.
 
 ### Changed

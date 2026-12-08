@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 module NepDate
-  # What whole-month arithmetic does when the day does not exist in the target month (D-02).
+  # What whole-month arithmetic does when the day does not exist in the target month.
   # +:clamp+ keeps the last day of the target month; +:spill+ moves the excess into the next
   # month. There is no fractional month arithmetic.
   module MonthOverflow

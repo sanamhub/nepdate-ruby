@@ -101,7 +101,7 @@ module NepDate
 
     # True when one range starts the day after the other ends. A range cannot start before
     # 1901-01-01 or after 2199-12-30, so a range that ends at the data edge simply has no
-    # adjacent successor and is never advanced past it (D-16).
+    # adjacent successor and is never advanced past it.
     def adjacent_to?(other)
       expect_range!(other)
       if self.end < other.start
@@ -114,7 +114,7 @@ module NepDate
     end
     alias_method :is_adjacent_to, :adjacent_to?
 
-    # The overlap, or +nil+ when the ranges do not touch (D-01, D-16).
+    # The overlap, or +nil+ when the ranges do not touch.
     def intersect(other)
       expect_range!(other)
       first = (start >= other.start) ? start : other.start

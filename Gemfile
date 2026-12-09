@@ -7,7 +7,7 @@ gem "nepdate-patro", path: "packages/nepdate-patro"
 
 # Development tools are pinned to the latest stable release from RubyGems.
 gem "benchmark-ips", "2.15.1"
-gem "json", "3.1.0"
+gem "json", "3.2.0"
 # minitest 5.26.0 and older declare `required_ruby_version < 4.0`, so the Ruby 4.0
 # matrix cell could not install the bundle. 5.26.1 lifts that cap.
 gem "minitest", "6.1.0"

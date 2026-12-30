@@ -13,7 +13,7 @@ gem "json", "3.1.0"
 gem "minitest", "6.1.0"
 gem "parser", "3.3.13.0"
 gem "rake", "13.4.2"
-gem "rbs", "4.2.0"
+gem "rbs", "4.3.0"
 # rubocop-ast 1.46 asks Prism for the versioned adapter that Ruby 4.0 no longer
 # ships. 1.50.0 supports Ruby 4.0 and still satisfies RuboCop's >= 1.44, < 2.0 range.
 gem "rubocop-ast", "1.51.0"
